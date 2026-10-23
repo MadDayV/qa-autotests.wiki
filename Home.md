@@ -38,4 +38,4 @@ SauceDemo publishes `standard_user` and `locked_out_user` on its login page. The
 
 ## Author
 
-David Madiyev, Almaty
+David Orlov, Almaty
